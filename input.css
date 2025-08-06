@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme{
+    --breakpoint-sm:30rem;
+    --default-font-family: "DM Sans", sans-serif;
+    --color-red500: hsl(10, 79%, 65%);
+    --color-blue300: hsl(186, 34%, 65%);
+    --color-brown950: hsl(25, 47%, 15%);
+    --color-brown400: hsl(28, 10%, 53%);
+    --color-red100: hsl(26, 66%, 93%);
+}
+
+html{
+    font-size: 1.125rem;
+}
