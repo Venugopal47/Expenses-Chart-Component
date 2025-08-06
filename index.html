@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="./output.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+  <title>Expenses chart component</title>
+</head>
+<body class="min-h-screen bg-red100 flex items-center justify-center">
+  <main class="flex flex-col gap-10 w-[min(30rem,90%)]">
+    <header class="bg-red500 rounded-2xl">
+      <div class="flex justify-between items-center py-6 w-[90%] mx-auto">
+        <div class="space-y-1">
+          <p class="text-red100 font-[400]">My balance</p>
+          <p class="text-white text-3xl font-[700]">$921.48</p>
+        </div>
+        <img src="./images/logo.svg" alt="logo">
+      </div>
+      
+    </header>
+    <section class="bg-white rounded-2xl ">
+      <div class="flex flex-col space-y-6 py-8 w-[90%] mx-auto ">
+        <h1 class="text-3xl text-brown950 font-[700] ">Spending - Last 7 days</h1>
+        <div id="charts" class="flex space-x-2 items-end justify-between sm:space-x-6">
+
+        </div>
+        <hr class="border-red100">
+        <div class="flex flex-col space-y-6 sm:flex-row sm:justify-between sm:items-end sm:space-y-0">
+          <div>
+            <p class="text-brown400 font-[400]">Total this month</p>
+            <p class="totalAmount text-brown950 text-5xl font-[700] md:text-7xl">$478.33</p>
+          </div>
+          <div>
+            <p class="text-brown950 font-[700]">+2.4%</p>
+            <p class="text-brown400 font-[400]">from last month</p>
+          </div>
+        </div>
+      </div>
+      
+    </section>
+  </main>
+  <script src="./index.js"></script>
+</body>
+</html>
